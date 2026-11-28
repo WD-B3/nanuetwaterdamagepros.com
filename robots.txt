@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nanuetwaterdamagepros.com/sitemap.xml
